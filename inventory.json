@@ -1,10 +1,18 @@
 {
   "dealership": "Mercedes Benz Nanaimo",
-  "generated_at": "2026-11-18T22:42:46",
-  "vehicle_count": 43,
+  "generated_at": "2026-12-10T20:43:05",
+  "vehicle_count": 48,
   "currency": "CAD",
   "note": "Index of vehicles published by AiOptics. Each vehicle links to its full detail page, which carries the complete structured data (odometer, trim, color, stock, etc.).",
   "vehicles": [
+    {
+      "name": "Chevrolet Silverado 1500 2011 for salein Nanaimo",
+      "vin": "3GCPCREA9BG157892",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/956feacdab15.html",
+      "condition": "used",
+      "price": 14495.0,
+      "price_currency": "CAD"
+    },
     {
       "name": "BMW 428i 2016 for salein Nanaimo",
       "vin": "WBA3N9C54GK250279",
@@ -26,7 +34,31 @@
       "vin": "1GC4YUEY6LF184376",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/b9d0aabfd847.html",
       "condition": "used",
-      "price": 58995.0,
+      "price": 56990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Volkswagen ID.4 2021 for salein Nanaimo",
+      "vin": "WVGBMPE26MP059854",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/e025337d6f4a.html",
+      "condition": "used",
+      "price": 32995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Chevrolet Corvette 2022 for salein Nanaimo",
+      "vin": "1G1YC3D44N5122453",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/fabf6009ecf6.html",
+      "condition": "used",
+      "price": 90990.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "Mazda CX-5 2022 for salein Nanaimo",
+      "vin": "JM3KFBDM8N0573503",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/61832913fddc.html",
+      "condition": "used",
+      "price": 30995.0,
       "price_currency": "CAD"
     },
     {
@@ -34,7 +66,7 @@
       "vin": "JN8BT3DD5PW314818",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/8d3c35264be2.html",
       "condition": "used",
-      "price": 26499.0,
+      "price": 25995.0,
       "price_currency": "CAD"
     },
     {
@@ -54,6 +86,25 @@
       "price_currency": "CAD"
     },
     {
+      "name": "GMC Sierra 2500 2025 for salein Nanaimo",
+      "vin": "1GT4UREY2SF164312",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/c09ec11cee22.html",
+      "condition": "used",
+      "price": 91995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2012 Mercedes-Benz S 550 4matic Sedan W4min Nanaimo",
+      "vin": "WDDNF9EB4CA486724",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/86accdae9092.html",
+      "year": 2012,
+      "make": "Mercedes-Benz",
+      "model": "S 550 4matic Sedan W4min Nanaimo",
+      "condition": "used",
+      "price": 34995.0,
+      "price_currency": "CAD"
+    },
+    {
       "name": "2013 Mercedes-Benz ML 350 Bluetec 4maticin Nanaimo",
       "vin": "4JGDA2EB7DA225144",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/54d882822e6c.html",
@@ -61,7 +112,7 @@
       "make": "Mercedes-Benz",
       "model": "ML 350 Bluetec 4maticin Nanaimo",
       "condition": "used",
-      "price": 16995.0,
+      "price": 15995.0,
       "price_currency": "CAD"
     },
     {
@@ -72,7 +123,7 @@
       "make": "Mercedes-Benz",
       "model": "GLK 250 Bluetecin Nanaimo",
       "condition": "used",
-      "price": 22595.0,
+      "price": 19990.0,
       "price_currency": "CAD"
     },
     {
@@ -105,7 +156,7 @@
       "make": "Mercedes-Benz",
       "model": "GLC",
       "condition": "used",
-      "price": 18990.0,
+      "price": 17495.0,
       "price_currency": "CAD"
     },
     {
@@ -120,25 +171,14 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2021 Mercedes-Benz GLA 250 4matic Suvin Nanaimo",
-      "vin": "W1N4N4HBXMJ169127",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/545f71834fa3.html",
-      "year": 2021,
+      "name": "2022 Mercedes-Benz E 450 4matic All-Terrainin Nanaimo",
+      "vin": "W1KZH6AB7NB012098",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/7813ffeed2d2.html",
+      "year": 2022,
       "make": "Mercedes-Benz",
-      "model": "GLA",
+      "model": "E 450 4matic All-Terrainin Nanaimo",
       "condition": "used",
-      "price": 31505.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2021 Mercedes-Benz GLB 35 AMG 4matic Suvin Nanaimo",
-      "vin": "W1N4M5BB2MW092452",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/d584eb90faa1.html",
-      "year": 2021,
-      "make": "Mercedes-Benz",
-      "model": "GLB",
-      "condition": "used",
-      "price": 38905.0,
+      "price": 44995.0,
       "price_currency": "CAD"
     },
     {
@@ -171,7 +211,7 @@
       "make": "Mercedes-Benz",
       "model": "GLC",
       "condition": "used",
-      "price": 30995.0,
+      "price": 28995.0,
       "price_currency": "CAD"
     },
     {
@@ -182,7 +222,7 @@
       "make": "Mercedes-Benz",
       "model": "GLC",
       "condition": "used",
-      "price": 43299.0,
+      "price": 42995.0,
       "price_currency": "CAD"
     },
     {
@@ -193,7 +233,7 @@
       "make": "Mercedes-Benz",
       "model": "GLE",
       "condition": "used",
-      "price": 63900.0,
+      "price": 62995.0,
       "price_currency": "CAD"
     },
     {
@@ -204,18 +244,7 @@
       "make": "Mercedes-Benz",
       "model": "GLA",
       "condition": "used",
-      "price": 33995.0,
-      "price_currency": "CAD"
-    },
-    {
-      "name": "2024 Mercedes-Benz GLE 350 4matic Suvin Nanaimo",
-      "vin": "4JGFB4FB0RB177391",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/1ceea8f57e70.html",
-      "year": 2024,
-      "make": "Mercedes-Benz",
-      "model": "GLE",
-      "condition": "used",
-      "price": 63990.0,
+      "price": 32995.0,
       "price_currency": "CAD"
     },
     {
@@ -230,17 +259,6 @@
       "price_currency": "CAD"
     },
     {
-      "name": "2025 Mercedes-Benz CLE 450 4matic Coupein Nanaimo",
-      "vin": "W1KMJ6BB0SF076100",
-      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/96939cd587f5.html",
-      "year": 2025,
-      "make": "Mercedes-Benz",
-      "model": "CLE 450 4matic Coupein Nanaimo",
-      "condition": "used",
-      "price": 74995.0,
-      "price_currency": "CAD"
-    },
-    {
       "name": "2025 Mercedes-Benz C 300 4matic Sedanin Nanaimo",
       "vin": "W1KAF4HB4SR266481",
       "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/cc7ab1153443.html",
@@ -248,7 +266,29 @@
       "make": "Mercedes-Benz",
       "model": "C 300 4matic Sedanin Nanaimo",
       "condition": "used",
-      "price": 49999.0,
+      "price": 48995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mercedes-Benz C 300 4matic Sedanin Nanaimo",
+      "vin": "W1KAF4HB0SR277820",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/5c7d86ef378c.html",
+      "year": 2025,
+      "make": "Mercedes-Benz",
+      "model": "C 300 4matic Sedanin Nanaimo",
+      "condition": "used",
+      "price": 50995.0,
+      "price_currency": "CAD"
+    },
+    {
+      "name": "2025 Mercedes-Benz Sprinter Cargo Van 2500 High Roof I4in Nanaimo",
+      "vin": "W1Y4KCHY5SP787802",
+      "url": "https://willyml1979-dotcom.github.io/mercedes-benz-nanaimo-mirror/used/b834af30d56b.html",
+      "year": 2025,
+      "make": "Mercedes-Benz",
+      "model": "Sprinter",
+      "condition": "used",
+      "price": 54595.0,
       "price_currency": "CAD"
     },
     {
